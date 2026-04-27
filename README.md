@@ -21,7 +21,7 @@ La app simula un inventario de 500 productos con actualizaciones de stock cada 5
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/Johan09CD/Carre-o-post1-u8-Apps
+git clone https://github.com/02230132004-miguel/Rizo_Arias-post1-u8
 ```
 
 2. Abre el proyecto en Android Studio
